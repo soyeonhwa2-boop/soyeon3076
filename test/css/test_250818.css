@@ -1,0 +1,14 @@
+h1 {
+    font-size: 40px;
+    color: #ff6600;
+    font-weight: 400; /*400은 레귤러사이즈*/
+}
+p {
+    font-size: 17px; /*기본글자 사이즈*/
+    color: #555555; /*기본글자 컬러*/
+    line-height: 1.5; /*줄간격 행간*/
+}
+strong {
+    color: #1d1d1d;
+    font-size: 20px;
+}
